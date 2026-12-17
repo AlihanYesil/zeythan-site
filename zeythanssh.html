@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ZeythanSSH: Linux sunuculara tek tıkla bağlanan, dosya yöneticisi ve hazır komutları olan ücretsiz Windows SSH uygulaması.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#090d14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ZEYTHAN">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://zeythann.com.tr/zeythanssh">
+  <meta property="og:title" content="ZeythanSSH: sunucuna tek tıkla bağlan | ZEYTHAN">
+  <meta property="og:description" content="Tek tıkla SSH, dosya yöneticisi, hazır komutlar, arkadaş erişimi. Ücretsiz Windows uygulaması.">
+  <meta property="og:image" content="https://zeythann.com.tr/zeythanssh-logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ZeythanSSH: sunucuna tek tıkla bağlan | ZEYTHAN">
+  <meta name="twitter:description" content="Tek tıkla SSH, dosya yöneticisi, hazır komutlar, arkadaş erişimi. Ücretsiz Windows uygulaması.">
+  <link rel="canonical" href="https://zeythann.com.tr/zeythanssh">
+  <title>ZeythanSSH: sunucuna tek tıkla bağlan | ZEYTHAN</title>
+  <link rel="icon" href="./zeythan-favicon.png">
+  <link rel="stylesheet" href="./bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./site.css?v=20260927c">
+  <script src="./config.js?v=20261214a" defer></script>
+  <script src="./sunucular.js?v=20261216c" defer></script>
+  <script src="./kaynak.js?v=20261217a" defer></script>
+    <style>
+    .dk-logo { width:72px; height:72px; margin-bottom:.4rem; }
+    .dk-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin:1.2rem 0 0; padding:0; list-style:none; }
+    .dk-chips li { padding:.35rem .8rem; border:1px solid var(--zeythan-line); border-radius:999px; color:#cfd6ff; font-size:.88rem; background:rgba(18,25,36,.6); }
+    .dk-meta { display:block; margin-top:.8rem; color:var(--zeythan-muted); font-size:.9rem; }
+    .dk-shots { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+    .dk-shots figure { margin:0; padding:.8rem; border:1px solid var(--zeythan-line); border-radius:18px; background:rgba(18,25,36,.78); text-align:center; }
+    .dk-shots img { width:100%; max-width:300px; height:auto; border-radius:12px; }
+    .dk-shots figcaption { margin-top:.6rem; color:#cfd6ff; font-weight:600; font-size:.95rem; }
+    .dk-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+    .dk-cards h3 { color:#f7f8fc; font-size:1.1rem; margin:.2rem 0 .5rem; }
+    .dk-cards p { margin:0; }
+    .dk-cards i { color:#97a5ff; font-size:1.3rem; }
+    @media (max-width: 900px) { .dk-shots, .dk-cards { grid-template-columns:1fr 1fr; } }
+    @media (max-width: 560px) { .dk-shots, .dk-cards { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="zeythan-bg-darker zeythan-vpn-page">
+<noscript><div class="alert alert-info text-center m-3" role="status">JavaScript kapali oldugu icin davet kodu otomatik yenilenemiyor. Discord'a katilmak icin <a href="https://discord.gg/vySpw7f4" target="_blank" rel="noopener noreferrer">bu baglantiya</a> tiklayin.</div></noscript>
+  <button class="zeythan-sidebar-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="zeythan-site-sidebar">
+    <i class="fas fa-bars" aria-hidden="true"></i>
+  </button>
+  <aside class="zeythan-sidebar" id="zeythan-site-sidebar" aria-hidden="true">
+    <div class="zeythan-sidebar-header">
+      <a class="zeythan-sidebar-brand" href="./"><img src="./zeythan-logo.webp" alt="ZEYTHAN logosu" width="42" height="42"><span>ZEYTHAN Topluluğu</span></a>
+      <button class="zeythan-sidebar-close" type="button" aria-label="Menüyü kapat"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>
+    <nav class="zeythan-sidebar-nav" aria-label="Ana menü">
+      <div class="zeythan-sidebar-section">
+        <span class="zeythan-sidebar-title">Sayfalar</span>
+        <a class="zeythan-sidebar-link" href="./" data-close-on-click="true">Anasayfa <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="./oyunlar" data-close-on-click="true">Oynanılan Oyunlar <i class="fas fa-gamepad" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="./yayincilarimiz" data-close-on-click="true">Yayıncılarımız <i class="fas fa-star" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="./aktiviteler" data-close-on-click="true">Sunucu Aktiviteleri <i class="fas fa-signal" aria-hidden="true"></i></a>
+        <details class="zeythan-vpn-sidebar-menu">
+          <summary class="zeythan-sidebar-link zeythan-vpn-sidebar-toggle">VPN <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+          <div class="zeythan-vpn-sidebar-submenu">
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./dpikalkan" data-close-on-click="true">DPI Kalkan <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item " href="./discord-vpn" data-close-on-click="true" >SplitWire <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./goodbyedpi" data-close-on-click="true">GoodbyeDPI <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+          </div>
+        </details>
+        <details class="zeythan-vpn-sidebar-menu">
+          <summary class="zeythan-sidebar-link zeythan-vpn-sidebar-toggle">Uygulamalarımız <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+          <div class="zeythan-vpn-sidebar-submenu">
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./dpikalkan" data-close-on-click="true">DPI Kalkan <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythan-downloader" data-close-on-click="true">Zeythan Downloader <i class="fas fa-download" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./temizlikpro" data-close-on-click="true">TemizlikPro <i class="fas fa-broom" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item active" href="./zeythanssh" data-close-on-click="true" aria-current="page">ZeythanSSH <i class="fas fa-terminal" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./kaynak-kodlari" data-kaynak-link style="display:none" data-close-on-click="true">Kaynak Kodları <i class="fas fa-code" aria-hidden="true"></i></a>
+          </div>
+        </details>
+        <a class="zeythan-sidebar-link" data-config="discordUrl" target="_blank" rel="noopener noreferrer">Discord Sunucusu <i class="fab fa-discord" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="#sunucular" data-sunucular-ac data-close-on-click="true">Sunucularımız <i class="fas fa-server" aria-hidden="true"></i></a>
+      </div>
+    </nav>
+  </aside>
+  <div class="zeythan-sidebar-overlay" aria-hidden="true"></div>
+
+  <main>
+    <section class="zeythan-vpn-hero">
+      <img class="dk-logo" src="./zeythanssh-logo.png" alt="ZeythanSSH logosu" width="72" height="72">
+      <span class="zeythan-vpn-eyebrow"><i class="fas fa-terminal" aria-hidden="true"></i> ZEYTHANSSH · WINDOWS · ÜCRETSİZ</span>
+      <h1>Sunucuna<br><span>tek tıkla bağlan</span></h1>
+      <p>ZeythanSSH, Linux sunucunu yönetmeyi kolaylaştıran ZEYTHAN yapımı SSH uygulaması. Terminal, dosya yöneticisi ve hazır komutlar tek pencerede.</p>
+      <a class="zeythan-vpn-primary-button" href="https://updates.zeythann.online/dl/vdsbaglan/download?platform=win">
+        <i class="fas fa-download" aria-hidden="true"></i> ZeythanSSH'i indir (Windows)
+      </a>
+      <span class="dk-meta">Windows 10 / 11</span>
+      <ul class="dk-chips">
+        <li>Tek tıkla bağlantı</li>
+        <li>Dosya yöneticisi</li>
+        <li>Kendini günceller</li>
+      </ul>
+    </section>
+
+    <section class="zeythan-vpn-content" aria-labelledby="uy-why-title">
+      <div class="zeythan-vpn-section-heading">
+        <span class="zeythan-vpn-eyebrow">NE İŞE YARAR?</span>
+        <h2 id="uy-why-title">Sunucu yönetimi, komut ezberlemeden</h2>
+      </div>
+      <div class="dk-cards">
+        <article class="zeythan-vpn-panel"><i class="fas fa-server" aria-hidden="true"></i><h3>Sunucu listesi</h3><p>Sunucularını bir kere ekle, sonra tek tıkla bağlan. Her bağlantı kendi terminal penceresinde açılır.</p></article>
+        <article class="zeythan-vpn-panel"><i class="fas fa-folder-open" aria-hidden="true"></i><h3>Dosya yöneticisi</h3><p>Sunucudaki klasörleri gez, dosyaları önizle. Dosyayı pencereye sürükle, sunucuya gönderilsin.</p></article>
+        <article class="zeythan-vpn-panel"><i class="fas fa-bolt" aria-hidden="true"></i><h3>Hazır komutlar</h3><p>Sık kullandığın komutları kaydet, tek tıkla çalıştır. Uzun komutları ezberlemene gerek kalmaz.</p></article>
+        <article class="zeythan-vpn-panel"><i class="fas fa-user-plus" aria-hidden="true"></i><h3>Arkadaş erişimi</h3><p>Arkadaşına kendi anahtarıyla erişim ver ve yetkisini sen seç. Kim ne yaptı, görebilirsin.</p></article>
+        <article class="zeythan-vpn-panel"><i class="fas fa-key" aria-hidden="true"></i><h3>Anahtarla güvenli giriş</h3><p>Şifre yerine SSH anahtarıyla bağlanır. Bilgilerin yalnız senin bilgisayarında durur.</p></article>
+        <article class="zeythan-vpn-panel"><i class="fas fa-rotate" aria-hidden="true"></i><h3>Kendini günceller</h3><p>Yeni sürüm çıkınca indirir, doğrular ve sessizce kurar.</p></article>
+      </div>
+    </section>
+
+    <section class="zeythan-vpn-content" id="kurulum" aria-labelledby="steps-title">
+      <div class="zeythan-vpn-section-heading">
+        <span class="zeythan-vpn-eyebrow">KURULUM</span>
+        <h2 id="steps-title">Üç adımda hazır</h2>
+      </div>
+      <div class="zeythan-vpn-steps">
+        <article class="zeythan-vpn-step">
+          <span class="zeythan-vpn-step-number">01</span>
+          <div><h3>İndir ve çalıştır</h3><p>Kurulum dosyasını indirip aç, İleri’ye bas.</p></div>
+        </article>
+        <article class="zeythan-vpn-step">
+          <span class="zeythan-vpn-step-number">02</span>
+          <div><h3>Uyarı çıkarsa</h3><p>"Windows bilgisayarınızı korudu" çıkarsa <strong>Ek bilgi</strong> → <strong>Yine de çalıştır</strong>. Uygulama imzasız olduğu için bu normal.</p></div>
+        </article>
+        <article class="zeythan-vpn-step">
+          <span class="zeythan-vpn-step-number">03</span>
+          <div><h3>Sunucunu ekle</h3><p><strong>Sunucu ekle</strong>'ye bas, adresi gir ve <strong>Bağlan</strong>'a tıkla. Arkadaşın dosya gönderdiyse içe aktarman yeterli.</p></div>
+        </article>
+      </div>
+
+      <section class="zeythan-vpn-faq" aria-labelledby="uy-faq-title">
+        <h2 id="uy-faq-title">Sık sorulanlar</h2>
+        <details><summary>Hangi sunucularla çalışır?</summary><p>SSH ile bağlanılabilen her Linux sunucusuyla (VDS, VPS, ev sunucusu) çalışır.</p></details>
+        <details><summary>Şifrem ya da anahtarım bir yere gönderiliyor mu?</summary><p>Hayır. Sunucu bilgileri ve anahtarlar yalnız senin bilgisayarında saklanır; bağlantı doğrudan sunucuna yapılır.</p></details>
+        <details><summary>Arkadaşım bağlantı dosyası gönderdi.</summary><p>Uygulamada <strong>Bağlantı dosyası içe aktar</strong>'a bas ve dosyayı seç. Sunucu listene eklenir.</p></details>
+        <details><summary>Nasıl kaldırırım?</summary><p>Ayarlar → Uygulamalar → <strong>ZeythanSSH</strong> → Kaldır.</p></details>
+      </section>
+    </section>
+
+  </main>
+  <footer class="zeythan-footer text-center py-4"><small>© <span id="currentYear"></span> ZEYTHAN Gaming Topluluğu · Adil ve keyifli oyun deneyimi</small></footer>
+  <script>
+    function setupZeythanSidebar() {
+      const body = document.body;
+      const sidebar = document.getElementById('zeythan-site-sidebar');
+      const toggleButton = document.querySelector('.zeythan-sidebar-toggle');
+      const closeButton = document.querySelector('.zeythan-sidebar-close');
+      const overlay = document.querySelector('.zeythan-sidebar-overlay');
+      if (!sidebar || !toggleButton || !closeButton || !overlay) return;
+      const closeSidebar = (returnFocus = false) => {
+        body.classList.remove('sidebar-open');
+        sidebar.setAttribute('aria-hidden', 'true');
+        overlay.setAttribute('aria-hidden', 'true');
+        toggleButton.setAttribute('aria-expanded', 'false');
+        if (returnFocus) toggleButton.focus();
+      };
+      toggleButton.addEventListener('click', () => {
+        body.classList.add('sidebar-open');
+        sidebar.setAttribute('aria-hidden', 'false');
+        overlay.setAttribute('aria-hidden', 'false');
+        toggleButton.setAttribute('aria-expanded', 'true');
+        closeButton.focus();
+      });
+      closeButton.addEventListener('click', () => closeSidebar(true));
+      overlay.addEventListener('click', () => closeSidebar(true));
+      sidebar.querySelectorAll('.zeythan-sidebar-link[data-close-on-click="true"]').forEach(link => link.addEventListener('click', () => closeSidebar()));
+      document.addEventListener('keydown', event => { if (event.key === 'Escape') closeSidebar(true); });
+    }
+    setupZeythanSidebar();document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

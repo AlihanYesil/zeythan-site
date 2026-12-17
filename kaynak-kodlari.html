@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#090d14">
+  <title>Kaynak Kodları | ZEYTHAN</title>
+  <link rel="icon" href="./zeythan-favicon.png">
+  <link rel="stylesheet" href="./bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./site.css?v=20260927c">
+  <script src="./config.js?v=20261214a" defer></script>
+  <script src="./sunucular.js?v=20261216c" defer></script>
+  <script src="./kaynak.js?v=20261217a" defer></script>
+  <style>
+    .kk-yol { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; margin:0 0 1rem; color:var(--zeythan-muted); font-size:.95rem; }
+    .kk-yol a { color:#97a5ff; text-decoration:none; }
+    .kk-yol a:hover { text-decoration:underline; }
+    .kk-projeler { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .kk-proje h3 { color:#f7f8fc; font-size:1.15rem; margin:.1rem 0 .35rem; display:flex; align-items:center; gap:.55rem; }
+    .kk-proje h3 i { color:#97a5ff; }
+    .kk-proje p { margin:0 0 .9rem; color:var(--zeythan-muted); font-size:.9rem; }
+    .kk-dugmeler { display:flex; flex-wrap:wrap; gap:.5rem; }
+    .kk-dugme { display:inline-flex; align-items:center; gap:.45rem; padding:.45rem .9rem; border:1px solid var(--zeythan-line); border-radius:999px; color:#e6e9ff; background:rgba(18,25,36,.6); text-decoration:none; font-size:.9rem; cursor:pointer; }
+    .kk-dugme:hover { border-color:#97a5ff; color:#fff; }
+    .kk-liste { list-style:none; margin:0; padding:0; border:1px solid var(--zeythan-line); border-radius:18px; overflow:hidden; background:rgba(18,25,36,.78); }
+    .kk-liste li + li { border-top:1px solid var(--zeythan-line); }
+    .kk-liste a { display:grid; grid-template-columns:1.4rem 1fr auto auto; gap:.8rem; align-items:center; padding:.6rem 1rem; color:#e6e9ff; text-decoration:none; }
+    .kk-liste a:hover { background:rgba(151,165,255,.08); }
+    .kk-liste i { color:#97a5ff; text-align:center; }
+    .kk-liste .kk-ad { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .kk-liste small { color:var(--zeythan-muted); white-space:nowrap; }
+    .kk-durum { color:var(--zeythan-muted); text-align:center; padding:2rem 0; }
+    @media (max-width: 700px) { .kk-projeler { grid-template-columns:1fr; } .kk-liste a { grid-template-columns:1.4rem 1fr auto; } .kk-liste .kk-tarih { display:none; } }
+  </style>
+</head>
+<body class="zeythan-bg-darker zeythan-vpn-page">
+  <button class="zeythan-sidebar-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="zeythan-site-sidebar">
+    <i class="fas fa-bars" aria-hidden="true"></i>
+  </button>
+  <aside class="zeythan-sidebar" id="zeythan-site-sidebar" aria-hidden="true">
+    <div class="zeythan-sidebar-header">
+      <a class="zeythan-sidebar-brand" href="./"><img src="./zeythan-logo.webp" alt="ZEYTHAN logosu" width="42" height="42"><span>ZEYTHAN Topluluğu</span></a>
+      <button class="zeythan-sidebar-close" type="button" aria-label="Menüyü kapat"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>
+    <nav class="zeythan-sidebar-nav" aria-label="Ana menü">
+      <div class="zeythan-sidebar-section">
+        <span class="zeythan-sidebar-title">Sayfalar</span>
+        <a class="zeythan-sidebar-link" href="./" data-close-on-click="true">Anasayfa <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="./oyunlar" data-close-on-click="true">Oynanılan Oyunlar <i class="fas fa-gamepad" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="./yayincilarimiz" data-close-on-click="true">Yayıncılarımız <i class="fas fa-star" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="./aktiviteler" data-close-on-click="true">Sunucu Aktiviteleri <i class="fas fa-signal" aria-hidden="true"></i></a>
+        <details class="zeythan-vpn-sidebar-menu">
+          <summary class="zeythan-sidebar-link zeythan-vpn-sidebar-toggle">VPN <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+          <div class="zeythan-vpn-sidebar-submenu">
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./dpikalkan" data-close-on-click="true">DPI Kalkan <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./discord-vpn" data-close-on-click="true">SplitWire <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./goodbyedpi" data-close-on-click="true">GoodbyeDPI <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+          </div>
+        </details>
+        <details class="zeythan-vpn-sidebar-menu" open>
+          <summary class="zeythan-sidebar-link zeythan-vpn-sidebar-toggle">Uygulamalarımız <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+          <div class="zeythan-vpn-sidebar-submenu">
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./dpikalkan" data-close-on-click="true">DPI Kalkan <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythan-downloader" data-close-on-click="true">Zeythan Downloader <i class="fas fa-download" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./temizlikpro" data-close-on-click="true">TemizlikPro <i class="fas fa-broom" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythanssh" data-close-on-click="true">ZeythanSSH <i class="fas fa-terminal" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item active" href="./kaynak-kodlari" data-close-on-click="true" aria-current="page">Kaynak Kodları <i class="fas fa-code" aria-hidden="true"></i></a>
+          </div>
+        </details>
+        <a class="zeythan-sidebar-link" data-config="discordUrl" target="_blank" rel="noopener noreferrer">Discord Sunucusu <i class="fab fa-discord" aria-hidden="true"></i></a>
+        <a class="zeythan-sidebar-link" href="#sunucular" data-sunucular-ac data-close-on-click="true">Sunucularımız <i class="fas fa-server" aria-hidden="true"></i></a>
+      </div>
+    </nav>
+  </aside>
+  <div class="zeythan-sidebar-overlay" aria-hidden="true"></div>
+
+  <main>
+    <section class="zeythan-vpn-hero">
+      <span class="zeythan-vpn-eyebrow"><i class="fas fa-lock" aria-hidden="true"></i> YALNIZ İZİNLİ ERİŞİM</span>
+      <h1>Kaynak <span>Kodları</span></h1>
+      <p>Projelerimizin kaynak kodları. Liste sunucudaki klasörden otomatik okunur; oraya eklenen proje burada kendiliğinden görünür.</p>
+    </section>
+
+    <section class="zeythan-vpn-content" aria-labelledby="kk-baslik">
+      <div class="zeythan-vpn-section-heading">
+        <span class="zeythan-vpn-eyebrow">PROJELER</span>
+        <h2 id="kk-baslik">Gözat veya indir</h2>
+      </div>
+      <nav class="kk-yol" id="kk-yol" aria-label="Klasör yolu"></nav>
+      <div id="kk-icerik"><p class="kk-durum">Yükleniyor…</p></div>
+    </section>
+  </main>
+  <footer class="zeythan-footer text-center py-4"><small>© <span id="currentYear"></span> ZEYTHAN Gaming Topluluğu · Adil ve keyifli oyun deneyimi</small></footer>
+  <script>
+    function setupZeythanSidebar() {
+      const body = document.body;
+      const sidebar = document.getElementById('zeythan-site-sidebar');
+      const toggleButton = document.querySelector('.zeythan-sidebar-toggle');
+      const closeButton = document.querySelector('.zeythan-sidebar-close');
+      const overlay = document.querySelector('.zeythan-sidebar-overlay');
+      if (!sidebar || !toggleButton || !closeButton || !overlay) return;
+      const closeSidebar = (returnFocus = false) => {
+        body.classList.remove('sidebar-open');
+        sidebar.setAttribute('aria-hidden', 'true');
+        overlay.setAttribute('aria-hidden', 'true');
+        toggleButton.setAttribute('aria-expanded', 'false');
+        if (returnFocus) toggleButton.focus();
+      };
+      toggleButton.addEventListener('click', () => {
+        body.classList.add('sidebar-open');
+        sidebar.setAttribute('aria-hidden', 'false');
+        overlay.setAttribute('aria-hidden', 'false');
+        toggleButton.setAttribute('aria-expanded', 'true');
+        closeButton.focus();
+      });
+      closeButton.addEventListener('click', () => closeSidebar(true));
+      overlay.addEventListener('click', () => closeSidebar(true));
+      sidebar.querySelectorAll('.zeythan-sidebar-link[data-close-on-click="true"]').forEach(link => link.addEventListener('click', () => closeSidebar()));
+      document.addEventListener('keydown', event => { if (event.key === 'Escape') closeSidebar(true); });
+    }
+    setupZeythanSidebar();document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+<script>
+(() => {
+  const yolEl = document.getElementById('kk-yol');
+  const icerik = document.getElementById('kk-icerik');
+  const kok = '/kaynak/';
+  const kac = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const boyut = n => n == null ? '' : n < 1024 ? n + ' B' : n < 1048576 ? (n / 1024).toFixed(1) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+  const tarih = s => { const d = new Date(s); return isNaN(d) ? '' : d.toLocaleDateString('tr-TR'); };
+  const url = parcalar => kok + parcalar.map(encodeURIComponent).join('/') + (parcalar.length ? '/' : '');
+  const ikon = ad => /\.(zip|rar|7z)$/i.test(ad) ? 'fa-file-zipper' : /\.(png|jpe?g|webp|svg|ico|gif)$/i.test(ad) ? 'fa-file-image' : /\.(cs|js|mjs|ts|py|ps1|bat|iss|xaml|html|css|json|xml|csproj|sln)$/i.test(ad) ? 'fa-file-code' : 'fa-file-lines';
+
+  const yolGoster = parcalar => {
+    let html = '<a href="#">Projeler</a>';
+    parcalar.forEach((p, i) => { html += ' / <a href="#' + kac(parcalar.slice(0, i + 1).map(encodeURIComponent).join('/')) + '">' + kac(p) + '</a>'; });
+    yolEl.innerHTML = html;
+  };
+
+  const kokGoster = liste => {
+    const zipler = new Map(liste.filter(e => e.type === 'file' && /\.zip$/i.test(e.name)).map(e => [e.name.replace(/\.zip$/i, ''), e]));
+    const klasorler = liste.filter(e => e.type === 'directory');
+    const sadeceZip = [...zipler.keys()].filter(ad => !klasorler.some(k => k.name === ad));
+    const kartlar = [...klasorler.map(k => k.name), ...sadeceZip].sort((a, b) => a.localeCompare(b, 'tr'));
+    if (!kartlar.length) { icerik.innerHTML = '<p class="kk-durum">Henüz kaynak kod eklenmemiş.</p>'; return; }
+    icerik.innerHTML = '<div class="kk-projeler">' + kartlar.map(ad => {
+      const z = zipler.get(ad);
+      const klasor = klasorler.find(k => k.name === ad);
+      const bilgi = z ? 'ZIP ' + boyut(z.size) + ' · ' + tarih(z.mtime) : 'Güncelleme: ' + tarih(klasor.mtime);
+      return '<article class="zeythan-vpn-panel kk-proje"><h3><i class="fas fa-folder-open" aria-hidden="true"></i>' + kac(ad) + '</h3><p>' + kac(bilgi) + '</p><div class="kk-dugmeler">' +
+        (klasor ? '<a class="kk-dugme" href="#' + encodeURIComponent(ad) + '"><i class="fas fa-code" aria-hidden="true"></i> Gözat</a>' : '') +
+        (z ? '<a class="kk-dugme" href="' + kok + encodeURIComponent(z.name) + '" download><i class="fas fa-download" aria-hidden="true"></i> İndir (.zip)</a>' : '') +
+        '</div></article>';
+    }).join('') + '</div>';
+  };
+
+  const klasorGoster = (parcalar, liste) => {
+    liste.sort((a, b) => (a.type === b.type ? a.name.localeCompare(b.name, 'tr') : a.type === 'directory' ? -1 : 1));
+    const ust = parcalar.length > 1 ? '#' + parcalar.slice(0, -1).map(encodeURIComponent).join('/') : '#';
+    icerik.innerHTML = '<ul class="kk-liste"><li><a href="' + kac(ust) + '"><i class="fas fa-turn-up" aria-hidden="true"></i><span class="kk-ad">..</span><small></small><small class="kk-tarih"></small></a></li>' +
+      liste.map(e => {
+        const klasor = e.type === 'directory';
+        const hedef = klasor ? '#' + [...parcalar, e.name].map(encodeURIComponent).join('/') : url(parcalar) + encodeURIComponent(e.name);
+        return '<li><a href="' + kac(hedef) + '"' + (klasor ? '' : ' target="_blank" rel="noopener"') + '><i class="fas ' + (klasor ? 'fa-folder' : ikon(e.name)) + '" aria-hidden="true"></i><span class="kk-ad">' + kac(e.name) + '</span><small>' + (klasor ? '' : boyut(e.size)) + '</small><small class="kk-tarih">' + tarih(e.mtime) + '</small></a></li>';
+      }).join('') + '</ul>';
+  };
+
+  const yukle = () => {
+    const parcalar = location.hash.slice(1).split('/').filter(Boolean).map(decodeURIComponent);
+    yolGoster(parcalar);
+    icerik.innerHTML = '<p class="kk-durum">Yükleniyor…</p>';
+    fetch(url(parcalar), { cache: 'no-store' })
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(liste => parcalar.length ? klasorGoster(parcalar, liste) : kokGoster(liste))
+      .catch(() => { icerik.innerHTML = '<p class="kk-durum">Liste alınamadı. Bu sayfaya yalnız izinli IP adresleri erişebilir.</p>'; });
+  };
+  window.addEventListener('hashchange', () => { yukle(); window.scrollTo({ top: document.getElementById('kk-baslik').offsetTop - 20 }); });
+  yukle();
+})();
+</script>
+</body>
+</html>

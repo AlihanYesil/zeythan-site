@@ -26,7 +26,10 @@
     <link href="./bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="./bootstrap.bundle.min.js" defer></script>
-    <script src="./config.js?v=20261023a" defer></script>
+    <script src="./config.js?v=20261214a" defer></script>
+    <script src="./sunucular.js?v=20261216c" defer></script>
+    <script src="./uygulamalar.js?v=20261217a" defer></script>
+    <script src="./kaynak.js?v=20261217a" defer></script>
     <style>
         * {
             margin: 0;
@@ -238,6 +241,18 @@
 
             .zeythan-hero-button-row .btn {
                 flex: 1 1 0;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .zeythan-hero-button-row .btn.zeythan-dpi-btn {
+                flex: 0 0 calc(50% - 0.425rem);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .zeythan-hero-button-row .btn.zeythan-dpi-btn {
+                flex: 0 0 calc(50% - 0.425rem);
             }
         }
 
@@ -652,6 +667,7 @@
                         VPN <i class="fas fa-chevron-down" aria-hidden="true"></i>
                     </summary>
                     <div class="zeythan-vpn-sidebar-submenu">
+                    <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./dpikalkan" data-close-on-click="true">DPI Kalkan <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
                         <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./discord-vpn"
                             data-close-on-click="true">
                             SplitWire <i class="fas fa-shield-halved" aria-hidden="true"></i>
@@ -662,16 +678,22 @@
                         </a>
                     </div>
                 </details>
+                <details class="zeythan-vpn-sidebar-menu">
+                  <summary class="zeythan-sidebar-link zeythan-vpn-sidebar-toggle">Uygulamalarımız <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                  <div class="zeythan-vpn-sidebar-submenu">
+                    <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./dpikalkan" data-close-on-click="true">DPI Kalkan <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+                    <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythan-downloader" data-close-on-click="true">Zeythan Downloader <i class="fas fa-download" aria-hidden="true"></i></a>
+                    <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./temizlikpro" data-close-on-click="true">TemizlikPro <i class="fas fa-broom" aria-hidden="true"></i></a>
+                    <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythanssh" data-close-on-click="true">ZeythanSSH <i class="fas fa-terminal" aria-hidden="true"></i></a>
+                    <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./kaynak-kodlari" data-kaynak-link style="display:none" data-close-on-click="true">Kaynak Kodları <i class="fas fa-code" aria-hidden="true"></i></a>
+                  </div>
+                </details>
                 <a class="zeythan-sidebar-link" data-config="discordUrl" target="_blank" rel="noopener"
                     data-close-on-click="true">
                     Discord Sunucusu
                     <i class="fab fa-discord"></i>
                 </a>
-                <a class="zeythan-sidebar-link" href="#" data-bs-toggle="modal" data-bs-target="#cs2Modal"
-                    data-close-on-click="true">
-                    CS2 Sunucumuz
-                    <i class="fab fa-steam"></i>
-                </a>
+                <a class="zeythan-sidebar-link" href="#sunucular" data-sunucular-ac data-close-on-click="true">Sunucularımız <i class="fas fa-server" aria-hidden="true"></i></a>
             </div>
 
         </nav>
@@ -714,23 +736,19 @@
                                 <i class="fab fa-discord"></i> Discord Sunucusuna Katıl
                             </a>
 
-                            <!-- CS2 Button with Modal -->
-                            <button class="btn btn-lg fw-semibold px-4" data-bs-toggle="modal"
-                                data-bs-target="#cs2Modal"
+                            <!-- Sunucularımız (sunucular.js) -->
+                            <button class="btn btn-lg fw-semibold px-4" type="button" data-sunucular-ac
                                 style="background: linear-gradient(135deg, #ff6a00 0%, #cc5500 100%); color: white; border-radius: 50px; box-shadow: 0 4px 15px rgba(255, 106, 0, 0.4);">
-                                <i class="fab fa-steam"></i> CS2 Sunucusuna Bağlan
+                                <i class="fas fa-server"></i> Sunucularımız <span data-sunucular-ozet></span>
                             </button>
                         </div>
 
                         <div class="zeythan-hero-button-row">
-                            <!-- VPN Buttons -->
-                            <a href="./discord-vpn" class="btn btn-lg fw-semibold px-4"
-                                style="background: linear-gradient(135deg, #6679f8 0%, #4a5bd0 100%); color: white; border-radius: 50px; box-shadow: 0 4px 15px rgba(88, 101, 242, 0.4);">
-                                <i class="fas fa-shield-halved"></i> VPN (SplitWire)
-                            </a>
-                            <a href="./goodbyedpi" class="btn btn-lg fw-semibold px-4"
-                                style="background: linear-gradient(135deg, #16a34a 0%, #0f7a38 100%); color: white; border-radius: 50px; box-shadow: 0 4px 15px rgba(22, 163, 74, 0.4);">
-                                <i class="fas fa-shield-halved"></i> VPN (GoodbyeDPI)
+                            <!-- Uygulamalarımız (uygulamalar.js) -->
+                            <a href="#uygulamalar" data-uygulamalar-ac class="btn btn-lg fw-semibold px-4 zeythan-dpi-btn"
+                                style="background: linear-gradient(135deg, #22c55e 0%, #15803d 100%); color: white; border-radius: 50px; box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4);">
+                                <i class="fas fa-grip"></i> Uygulamalarımız
+                                <span class="badge rounded-pill bg-light text-dark ms-1" style="font-size: 0.7rem;">YENİ</span>
                             </a>
                         </div>
                     </div>
@@ -751,47 +769,6 @@
         <small>© <span id="currentYear"></span> ZEYTHAN Gaming Topluluğu · Adil ve keyifli oyun deneyimi</small>
     </footer>
 
-    <!-- CS2 Modal -->
-    <div class="modal fade" id="cs2Modal" tabindex="-1">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content zeythan-modal-content zeythan-bg-darker border-light">
-                <div class="modal-header zeythan-modal-header border-light">
-                    <h5 class="modal-title text-white">
-                        <i class="fab fa-steam"></i> Counter-Strike 2 Sunucu
-                    </h5>
-                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="alert alert-warning text-dark mb-3" role="status"><i class="fas fa-tools"
-                            aria-hidden="true"></i> CS2 sunucumuz şu an için bakımdadır.</div>
-                    <div class="mb-3">
-                        <label class="form-label zeythan-form-label text-muted">Sunucu Bilgisi:</label>
-                        <div class="input-group">
-                            <input type="text"
-                                class="form-control zeythan-form-control bg-secondary text-white border-light"
-                                id="cs2ServerInfo" value="CONNECT 31.42.127.74" data-config="cs2ConnectCommand"
-                                readonly>
-                            <button class="btn btn-primary" type="button" onclick="copyCS2Info()">
-                                <i class="fas fa-copy"></i> Kopyala
-                            </button>
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <label class="form-label zeythan-form-label text-muted">Sunucuya Bağlan:</label>
-                        <a href="steam://connect/31.42.127.74" data-config="cs2SteamUrl" class="btn btn-success w-100">
-                            <i class="fab fa-steam"></i> CS2'de Sunucuya Git
-                        </a>
-                    </div>
-                    <div class="alert alert-secondary text-dark mt-3">
-                        <i class="fas fa-info-circle"></i> Sunucu bilgisini kopyalayarak arkadaşlarına paylaşabilirsin!
-                    </div>
-                </div>
-                <div class="modal-footer zeythan-modal-footer border-light">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
-                </div>
-            </div>
-        </div>
-    </div>
 
     <!-- Sunucu Aktiviteleri Modal -->
     <div class="modal fade" id="activityModal" tabindex="-1" aria-labelledby="activityModalLabel" aria-hidden="true">

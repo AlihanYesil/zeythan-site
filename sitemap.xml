@@ -4,5 +4,9 @@
   <url><loc>https://zeythann.com.tr/oyunlar</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://zeythann.com.tr/yayincilarimiz</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zeythann.com.tr/discord-vpn</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://zeythann.com.tr/dpikalkan</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zeythann.com.tr/zeythanssh</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zeythann.com.tr/temizlikpro</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://zeythann.com.tr/zeythan-downloader</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://zeythann.com.tr/goodbyedpi</loc><lastmod>2026-09-25</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>

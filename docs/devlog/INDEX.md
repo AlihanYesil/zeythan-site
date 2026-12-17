@@ -20,3 +20,7 @@ Türler: `feat` `fix` `perf` `refactor` `docs` `chore` `decision` · Durum: `don
 |---|---|---|---|---|---|---|
 <!-- ROWS:APPEND-BELOW -->
 | [#0001](entries/0001-fix-aktivite-mixed-content.md) | 2026-10-23 | fix | Aktivite isteği mixed content düzeltmesi | done | HTTPS sayfada HTTP API adresi engelleniyordu; fallback + no-store eklendi | [detay](entries/0001-fix-aktivite-mixed-content.md) |
+| 0002 | 2026-12-16 | feat | Sunucularımız popup ve Projelerimiz menüsü | done | CS2 düğmesi canlı durumlu sunucu penceresine dönüştü; menüye Projelerimiz klasörü | [0002](entries/0002-feat-sunucularimiz-popup-ve-projelerimiz-menusu.md) |
+| [#0003](entries/0003-feat-menuye-zeythanssh-indirme-linki.md) | 2026-12-17 | feat | Menüye ZeythanSSH indirme linki | done | Yan menüye ZeythanSSH indirme linki | [detay](entries/0003-feat-menuye-zeythanssh-indirme-linki.md) |
+| [#0004](entries/0004-feat-kaynak-kodlari-sayfasi.md) | 2026-12-17 | feat | Kaynak Kodları sayfası (IP kısıtlı) | done | Projelerimiz altına sunucudan otomatik listelenen kaynak kodları; yalnız izinli IP | [detay](entries/0004-feat-kaynak-kodlari-sayfasi.md) |
+| [#0005](entries/0005-feat-uygulamalarimiz-tanitim-sayfalari.md) | 2026-12-17 | feat | Uygulamalarımız: tanıtım sayfaları | done | Menü adı Uygulamalarımız; uygulama linkleri indirme yerine tanıtım sayfası açar; dpikalkan alt alanı ana sayfaya yönlenir | [detay](entries/0005-feat-uygulamalarimiz-tanitim-sayfalari.md) |

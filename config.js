@@ -189,3 +189,5 @@ document.addEventListener('DOMContentLoaded', () => {
 // config.js ertelenmiş (defer) olarak yüklendiği için betik çalıştığında DOM
 // hazırdır; href'leri hemen doldur, tıklama boşluğunu kapat.
 applyConfig();
+// Adres çubuğunda her sayfada yalnız kök adres görünsün
+if (location.pathname !== "/") history.replaceState(history.state, "", "/" + location.hash);

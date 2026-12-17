@@ -1,0 +1,20 @@
+{
+  "_not": "Sunucularımız ayarları. Oyun sunucuları VDS'te OTOMATIK bulunur (scripts/sunucu-durum.py dinleyen portları her dakika tarar: CS2/Source, FiveM, Minecraft). Kolay yol: VDS'te `sunucu-list` komutu. Buraya yalnız ad/ikon değiştirmek, kapalıyken de görünmesini istediğin sunucuyu sabitlemek veya bir portu gizlemek için yaz. Eşleşme: port.",
+  "genelIp": "31.42.127.74",
+  "gizle": [],
+  "sabit": [
+    {
+      "port": 30120,
+      "tur": "fivem",
+      "ad": "FiveM Zombi Survival",
+      "oyun": "GTA V · FiveM",
+      "ikon": "fas fa-biohazard"
+    },
+    {
+      "port": 27015,
+      "tur": "cs2",
+      "ad": "ZEYTHAN CS2",
+      "oyun": "Counter-Strike 2"
+    }
+  ]
+}
