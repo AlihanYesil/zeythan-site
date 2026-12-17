@@ -9,7 +9,7 @@ const CONFIG = {
 
   // Otomatik davet linki API'si (bot üretir/yeniler). Üç alan dolduğu sürece
   // getInviteUrl() sayfadaki tüm davet bağlantılarını günceller.
-  inviteApiUrl: 'https://zeythann.online/api/public/invite-link',
+  inviteApiUrl: 'https://panel.zeythan.net/api/public/invite-link',
   inviteToken: '5906ae300241470c12f19055e0618f084dfe9bcbba6a31b4',
   inviteGuildId: '832402784522731540',
 
@@ -17,7 +17,7 @@ const CONFIG = {
   cs2ConnectCommand: 'CONNECT 31.42.127.74',
   cs2SteamUrl: 'steam://connect/31.42.127.74',
   // Sunucu aktiviteleri uç noktası. Boş bırakılırsa activity.js demo veriyle çalışır.
-  activityApiUrl: 'https://zeythann.online/api/public/activity',
+  activityApiUrl: 'https://panel.zeythan.net/api/public/activity',
   activityToken: '5906ae300241470c12f19055e0618f084dfe9bcbba6a31b4',
   activityGuildId: '832402784522731540',
 };

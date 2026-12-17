@@ -41,7 +41,7 @@
 
     // HTTPS sayfadan HTTP adrese istek atılırsa tarayıcı mixed content olarak engeller.
     // Eski/yedek config'lerde adres http:// kalmışsa botun HTTPS ucuna düşeriz.
-    var HTTPS_ACTIVITY_FALLBACK = 'https://zeythann.online/api/public/activity';
+    var HTTPS_ACTIVITY_FALLBACK = 'https://panel.zeythan.net/api/public/activity';
 
     function buildApiUrl() {
         var cfg = getConfig();

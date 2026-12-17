@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""sunucu-list: zeythann.com.tr "Sunucularımız" listesini yönetir.
+"""sunucu-list: zeythan.net "Sunucularımız" listesini yönetir.
 
 Kullanım:
   sunucu-list                 TUI (oklar + kısayollar; düz menü: sunucu-list menu)
@@ -146,7 +146,7 @@ def liste():
     d = durum_oku()
     gizli = {int(p) for p in a["gizle"]}
     print()
-    print(K + "ZEYTHAN · Sunucularımız" + R + GRI + "   (site: zeythann.com.tr, son tarama: %s UTC)" % d.get("guncelleme", "?") + R)
+    print(K + "ZEYTHAN · Sunucularımız" + R + GRI + "   (site: zeythan.net, son tarama: %s UTC)" % d.get("guncelleme", "?") + R)
     print(GRI + "%-3s %-7s %-6s %-9s %-30s %-8s %s" % ("#", "DURUM", "PORT", "TÜR", "AD", "OYUNCU", "KAYNAK") + R)
     sunucular = d.get("sunucular", [])
     for i, s in enumerate(sunucular, 1):
@@ -433,7 +433,7 @@ class Tui:
         self.yaz(1, 1, "● %d açık" % acik, self.r["yesil"] | c.A_BOLD)
         self.yaz(1, 13, "● %d kapalı" % kapali, self.r["kirmizi"] | c.A_BOLD)
         self.yaz(1, 27, "● %d gizli" % gizli, self.r["gri"])
-        self.yaz(1, 40, "zeythann.com.tr", self.r["gri"])
+        self.yaz(1, 40, "zeythan.net", self.r["gri"])
 
         # tablo
         sut = [("DURUM", 8), ("PORT", 7), ("TÜR", 10), ("AD", max(16, w - 62)), ("OYUNCU", 9), ("KAYNAK", 9)]
