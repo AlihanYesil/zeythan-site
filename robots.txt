@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /kaynak/
+Disallow: /kaynak-kodlari
 
 Sitemap: https://zeythan.net/sitemap.xml

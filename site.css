@@ -126,7 +126,7 @@ a:focus-visible,button:focus-visible,input:focus-visible { outline:3px solid var
 .zeythan-vpn-page .zeythan-sidebar-header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .zeythan-vpn-page .zeythan-sidebar-brand { display:flex; align-items:center; gap:12px; color:#f0f6fc; font-size:1rem; font-weight:600; text-decoration:none; }
 .zeythan-vpn-page .zeythan-sidebar-brand img { width:42px; height:42px; border:2px solid rgba(88,166,255,.5); border-radius:50%; object-fit:cover; }
-.zeythan-vpn-page .zeythan-sidebar-close { display:flex; align-items:center; justify-content:center; width:36px; height:36px; border:0; border-radius:50%; color:#f0f6fc; background:rgba(48,54,61,.55); cursor:pointer; }
+.zeythan-vpn-page .zeythan-sidebar-close { display:flex; align-items:center; justify-content:center; width:40px; height:40px; border:0; border-radius:50%; color:#f0f6fc; background:rgba(48,54,61,.55); cursor:pointer; }
 .zeythan-vpn-page .zeythan-sidebar-nav,.zeythan-vpn-page .zeythan-sidebar-section { display:flex; flex-direction:column; gap:8px; }
 .zeythan-vpn-page .zeythan-sidebar-title { margin:.3rem 0; color:#8b949e; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; }
 .zeythan-vpn-page .zeythan-sidebar-link { display:flex; align-items:center; justify-content:space-between; min-height:46px; padding:10px 12px; border:1px solid transparent; border-radius:10px; color:#f0f6fc; background:rgba(22,27,34,.6); text-decoration:none; font-weight:500; transition:border-color .2s ease,background .2s ease,transform .2s ease; }
