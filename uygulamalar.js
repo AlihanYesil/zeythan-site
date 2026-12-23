@@ -7,7 +7,7 @@
   'use strict';
 
   var UYGULAMALAR = [
-    { ad: 'DPI Kalkan', aciklama: "Discord'a tek tıkla bağlan", sayfa: './dpikalkan', logo: './dpikalkan-logo.svg', renk: '#22c55e' },
+    { ad: 'ZeythanDPI', aciklama: "Discord'a tek tıkla bağlan", sayfa: './zeythandpi', logo: './zeythandpi-logo.svg', renk: '#22c55e' },
     { ad: 'Zeythan Downloader', aciklama: 'Hızlı indirme, video ve fotoğraf', sayfa: './zeythan-downloader', logo: './zeythan-downloader-logo.png', renk: '#3b82f6' },
     { ad: 'TemizlikPro', aciklama: "Gereksiz dosya temizliği, RAM'i rahatlatır", sayfa: './temizlikpro', logo: './temizlikpro-logo.png', renk: '#a855f7' },
     { ad: 'ZeythanSSH', aciklama: 'Sunucuna tek tıkla bağlan', sayfa: './zeythanssh', logo: './zeythanssh-logo.png', renk: '#f59e0b' },
