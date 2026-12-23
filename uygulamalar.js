@@ -11,7 +11,9 @@
     { ad: 'Zeythan Downloader', aciklama: 'Hızlı indirme, video ve fotoğraf', sayfa: './zeythan-downloader', logo: './zeythan-downloader-logo.png', renk: '#3b82f6' },
     { ad: 'TemizlikPro', aciklama: "Gereksiz dosya temizliği, RAM'i rahatlatır", sayfa: './temizlikpro', logo: './temizlikpro-logo.png', renk: '#a855f7' },
     { ad: 'ZeythanSSH', aciklama: 'Sunucuna tek tıkla bağlan', sayfa: './zeythanssh', logo: './zeythanssh-logo.png', renk: '#f59e0b' },
-    { ad: 'OyunAyar', aciklama: 'Oyun ayarlarını tek tıkla yap', sayfa: './oyunayar', logo: './oyunayar-logo.png', renk: '#06b6d4' }
+    { ad: 'OyunAyar', aciklama: 'Oyun ayarlarını tek tıkla yap', sayfa: './oyunayar', logo: './oyunayar-logo.png', renk: '#06b6d4' },
+    { ad: 'Geçit', aciklama: 'Laptoplar için önerilen DPI aracı', sayfa: './gecit', logo: './gecit-logo.svg', renk: '#6366f1' },
+    { ad: 'Xtreamly', aciklama: 'M3U ve yayın oynatıcı', sayfa: './xtreamly', logo: './xtreamly-logo.png', renk: '#ec4899' }
   ];
 
   var pencere = null;
@@ -55,8 +57,8 @@
     var ozet = pencere.querySelector('.zs-ozet');
     var p1 = el('span', 'zs-hap'); p1.innerHTML = '<i class="fas fa-grip" aria-hidden="true"></i> ';
     p1.appendChild(document.createTextNode(UYGULAMALAR.length + ' uygulama'));
-    var p2 = el('span', 'zs-hap'); p2.innerHTML = '<i class="fab fa-windows" aria-hidden="true"></i> ';
-    p2.appendChild(document.createTextNode('Windows · Ücretsiz'));
+    var p2 = el('span', 'zs-hap'); p2.innerHTML = '<i class="fas fa-download" aria-hidden="true"></i> ';
+    p2.appendChild(document.createTextNode('İndirmesi ücretsiz'));
     ozet.appendChild(p1); ozet.appendChild(p2);
     var izgara = pencere.querySelector('.zs-izgara');
     UYGULAMALAR.forEach(function (u) { izgara.appendChild(kart(u)); });
@@ -82,7 +84,7 @@
     var css =
       '.zu-ikon img{width:34px;height:34px;object-fit:contain}' +
       '.zu-alt::before{display:none}' +
-      '.zs-hap .fa-grip,.zs-hap .fa-windows{font-size:.85rem;color:#97a5ff}' +
+      '.zs-hap .fa-grip,.zs-hap .fa-download{font-size:.85rem;color:#97a5ff}' +
       '.zu-ok{flex:none;color:#a7b0c0;font-size:.9rem;transition:transform .2s ease,color .2s ease}' +
       'a.zs-kart:hover .zu-ok{color:var(--zs-renk);transform:translateX(3px)}';
     var s = document.createElement('style');
