@@ -7,13 +7,13 @@
   'use strict';
 
   var UYGULAMALAR = [
+    { ad: 'Zeythan Launcher', aciklama: 'Uygulamaların ve oyunların tek yerde', sayfa: './zeythan-launcher', logo: './zeythan-launcher-logo.png', renk: '#2fbf71' },
     { ad: 'ZeythanDPI', aciklama: "Discord'a tek tıkla bağlan", sayfa: './zeythandpi', logo: './zeythandpi-logo.svg', renk: '#22c55e' },
     { ad: 'Zeythan Downloader', aciklama: 'Hızlı indirme, video ve fotoğraf', sayfa: './zeythan-downloader', logo: './zeythan-downloader-logo.png', renk: '#3b82f6' },
-    { ad: 'TemizlikPro', aciklama: "Gereksiz dosya temizliği, RAM'i rahatlatır", sayfa: './temizlikpro', logo: './temizlikpro-logo.png', renk: '#a855f7' },
-    { ad: 'ZeythanSSH', aciklama: 'Sunucuna tek tıkla bağlan', sayfa: './zeythanssh', logo: './zeythanssh-logo.png', renk: '#f59e0b' },
-    { ad: 'OyunAyar', aciklama: 'Oyun ayarlarını tek tıkla yap', sayfa: './oyunayar', logo: './oyunayar-logo.png', renk: '#06b6d4' },
+    { ad: 'CleanerPro', aciklama: "Gereksiz dosya temizliği, RAM'i rahatlatır", sayfa: './temizlikpro', logo: './temizlikpro-logo.png', renk: '#a855f7' },
+    { ad: 'RemoteZ', aciklama: 'Sunucuna tek tıkla bağlan', sayfa: './remotez', logo: './remotez-logo.png', renk: '#f59e0b' },
+    { ad: 'GameOptimizer', aciklama: 'Oyun ayarlarını tek tıkla yap', sayfa: './oyunayar', logo: './oyunayar-logo.png', renk: '#06b6d4' },
     { ad: 'Geçit', aciklama: 'Laptoplar için önerilen DPI aracı', sayfa: './gecit', logo: './gecit-logo.svg', renk: '#6366f1' },
-    { ad: 'Xtreamly', aciklama: 'M3U ve yayın oynatıcı', sayfa: './xtreamly', logo: './xtreamly-logo.png', renk: '#ec4899' }
   ];
 
   var pencere = null;
@@ -65,6 +65,9 @@
     pencere.querySelector('.zs-x').addEventListener('click', kapat);
     pencere.querySelector('.zs-kapat').addEventListener('click', kapat);
     pencere.addEventListener('click', function (e) { if (e.target === pencere) kapat(); });
+    pencere.addEventListener('close', function () {
+      if (location.hash === '#uygulamalar') history.replaceState(history.state, '', location.pathname + location.search);
+    });
     document.body.appendChild(pencere);
   }
 
@@ -73,6 +76,7 @@
     if (!pencere) pencereOlustur();
     if (typeof pencere.showModal === 'function') { if (!pencere.open) pencere.showModal(); }
     else pencere.setAttribute('open', '');
+    history.replaceState(history.state, '', '#uygulamalar');
   }
 
   function kapat() {

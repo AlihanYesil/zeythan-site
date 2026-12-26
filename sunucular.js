@@ -164,6 +164,9 @@
     pencere.querySelector('.zs-kapat').addEventListener('click', kapat);
     pencere.addEventListener('click', function (e) { if (e.target === pencere) kapat(); });
     pencere.addEventListener('close', function () { clearInterval(zamanlayici); zamanlayici = null; });
+    pencere.addEventListener('close', function () {
+      if (location.hash === '#sunucular') history.replaceState(history.state, '', location.pathname + location.search);
+    });
     document.body.appendChild(pencere);
   }
 
@@ -176,6 +179,7 @@
     yenile();
     clearInterval(zamanlayici);
     zamanlayici = setInterval(yenile, YENILE_MS);
+    history.replaceState(history.state, '', '#sunucular');
   }
 
   function kapat() {

@@ -6,15 +6,10 @@
     {
       "port": 30120,
       "tur": "fivem",
+      "host": "31.42.127.74",
       "ad": "FiveM Zombi Survival",
       "oyun": "GTA V · FiveM",
       "ikon": "fas fa-biohazard"
-    },
-    {
-      "port": 27015,
-      "tur": "cs2",
-      "ad": "ZEYTHAN CS2",
-      "oyun": "Counter-Strike 2"
     }
   ]
 }

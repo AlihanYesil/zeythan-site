@@ -26,8 +26,8 @@
   <link rel="stylesheet" href="./bootstrap.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="./site.css?v=20261222a">
-  <script src="./config.js?v=20261214a" defer></script>
-  <script src="./sunucular.js?v=20261216c" defer></script>
+  <script src="./config.js?v=20261226a" defer></script>
+  <script src="./sunucular.js?v=20261226a" defer></script>
   <script src="./kaynak.js?v=20261217a" defer></script>
     <style>
     .dk-logo { width:72px; height:72px; margin-bottom:.4rem; }
@@ -74,11 +74,12 @@
         <details class="zeythan-vpn-sidebar-menu">
           <summary class="zeythan-sidebar-link zeythan-vpn-sidebar-toggle">Uygulamalarımız <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
           <div class="zeythan-vpn-sidebar-submenu">
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythan-launcher" data-close-on-click="true">Zeythan Launcher <i class="fas fa-rocket" aria-hidden="true"></i></a>
             <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythandpi" data-close-on-click="true">ZeythanDPI <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
             <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythan-downloader" data-close-on-click="true">Zeythan Downloader <i class="fas fa-download" aria-hidden="true"></i></a>
-            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./temizlikpro" data-close-on-click="true">TemizlikPro <i class="fas fa-broom" aria-hidden="true"></i></a>
-            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./zeythanssh" data-close-on-click="true">ZeythanSSH <i class="fas fa-terminal" aria-hidden="true"></i></a>
-            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./oyunayar" data-close-on-click="true">OyunAyar <i class="fas fa-gauge-high" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./temizlikpro" data-close-on-click="true">CleanerPro <i class="fas fa-broom" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./remotez" data-close-on-click="true">RemoteZ <i class="fas fa-terminal" aria-hidden="true"></i></a>
+            <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./oyunayar" data-close-on-click="true">GameOptimizer <i class="fas fa-gauge-high" aria-hidden="true"></i></a>
             <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./gecit" data-close-on-click="true">Geçit <i class="fas fa-laptop" aria-hidden="true"></i></a>
             <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./xtreamly" data-close-on-click="true">Xtreamly <i class="fas fa-tv" aria-hidden="true"></i></a>
             <a class="zeythan-sidebar-link zeythan-vpn-sidebar-item" href="./kaynak-kodlari" data-kaynak-link style="display:none" data-close-on-click="true">Kaynak Kodları <i class="fas fa-code" aria-hidden="true"></i></a>
@@ -94,13 +95,17 @@
   <main>
     <section class="zeythan-vpn-hero">
       <img class="dk-logo" src="./zeythandpi-logo.svg" alt="ZeythanDPI logosu" width="72" height="72">
-      <span class="zeythan-vpn-eyebrow"><i class="fas fa-shield-halved" aria-hidden="true"></i> ZEYTHANDPI · WINDOWS · ÜCRETSİZ</span>
+      <span class="zeythan-vpn-eyebrow"><i class="fas fa-shield-halved" aria-hidden="true"></i> ZEYTHANDPI · WINDOWS · LINUX · ÜCRETSİZ</span>
       <h1>Discord'a<br><span>tek tıkla bağlan</span></h1>
       <p>ZeythanDPI, GoodbyeDPI'ı arka planda senin yerine çalıştıran ZEYTHAN yapımı Windows uygulaması. Komut satırı yok, RAR yok, script denemek yok: kur, modu seç, unut.</p>
       <a class="zeythan-vpn-primary-button" href="https://updates.zeythan.net/dl/dpikalkan/download?platform=win" onclick="fetch('/dl/dpikalkan/surum.json?indir=1&amp;t='+Date.now(),{keepalive:true,cache:'no-store'}).catch(function(){})">
         <i class="fas fa-download" aria-hidden="true"></i> ZeythanDPI'ı indir (Windows)
       </a>
-      <span class="dk-meta">Windows 10 / 11 · yaklaşık 2,3 MB</span>
+      <span class="dk-meta">Windows 10 / 11 · yaklaşık 6,4 MB</span>
+      <a class="zeythan-vpn-primary-button" id="dk-linux" style="margin-top:1rem" href="/dl/dpikalkan/ZeythanDPI-Linux-1.4.1.tar.gz">
+        <i class="fab fa-linux" aria-hidden="true"></i> ZeythanDPI&#39;ı indir (Linux)
+      </a>
+      <span class="dk-meta">Linux 64 bit · yaklaşık 7,3 MB · arşivi aç, içinde <code>sudo ./kur.sh</code> çalıştır</span>
       <p class="dk-meta" id="dk-istat" hidden><strong id="dk-aktif">0</strong> kişi kullanıyor · <strong id="dk-indirme">0</strong> indirme</p>
       <ul class="dk-chips">
         <li>Oyunlarda ek ping yok</li>
@@ -167,7 +172,7 @@
       </section>
     </section>
   </main>
-  <footer class="zeythan-footer text-center py-4"><small>© <span id="currentYear"></span> ZEYTHAN Gaming Topluluğu · Adil ve keyifli oyun deneyimi</small></footer>
+  <footer class="zeythan-footer text-center py-4"><a href="https://slint.dev" rel="noopener" class="d-block mb-2"><img src="/zeythandpi-slint.svg" alt="Made with Slint" width="106" height="49"></a><small>© <span id="currentYear"></span> ZEYTHAN Gaming Topluluğu · Adil ve keyifli oyun deneyimi</small></footer>
   <script>
     function setupZeythanSidebar() {
       const body = document.body;
@@ -203,6 +208,11 @@ fetch('/dpikalkan-istatistik.json?t=' + Date.now()).then(r => r.ok ? r.json() : 
   document.getElementById('dk-aktif').textContent = (j.aktif_7g || 0).toLocaleString('tr-TR');
   document.getElementById('dk-indirme').textContent = (j.indirme || 0).toLocaleString('tr-TR');
   document.getElementById('dk-istat').hidden = false;
+}).catch(() => {});
+</script>
+<script>
+fetch('/dl/dpikalkan/surum-linux.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(j => {
+  if (j && j.url) document.getElementById('dk-linux').href = j.url;
 }).catch(() => {});
 </script>
 </body>

@@ -1,0 +1,19 @@
+{
+  "apps": [
+    { "id": "zeythandpi", "name": "ZeythanDPI", "exe": "DPIKalkan.exe", "app_id": "6968CCE3-DF5C-46B7-94DE-73CAFA0114A9",
+      "feed": "https://zeythan.net/dl/dpikalkan/surum.json", "summary": "Engellere takılmadan bağlan.",
+      "description": "Erişim engellerini aşmak ve iş VPN'ine bağlanmak için tek uygulama." },
+    { "id": "oyunayar", "name": "GameOptimizer", "exe": "OyunAyar.exe", "app_id": "5C1E7F0A-93D4-4B7E-8A26-D1F3B6A0C742",
+      "feed": "https://updates.zeythan.net/dl/oyunayar/manifest.json", "summary": "Oyun ayarlarını tek tıkla yap.",
+      "description": "Bilgisayarını ve oyunlarını tarar, oyun içi ayarları ve ekran kartı ayarlarını tek tıkla yapar." },
+    { "id": "cleanerpro", "name": "CleanerPro", "exe": "TemizlikPro.exe", "app_id": "B7E3C1A4-5D2F-4E8B-9A61-3C0F7D2E84B9",
+      "feed": "https://updates.zeythan.net/dl/temizlikpro-kurulum/manifest.json", "summary": "Bilgisayarını temizle.",
+      "description": "Gereksiz dosyaları temizleyen ve sistemi derli toplu tutan araç." },
+    { "id": "downloader", "name": "Zeythan Downloader", "exe": "HizIndir.exe", "app_id": "B2584052-9FDD-4CA7-9E6E-0453579E6EEB",
+      "feed": "https://updates.zeythan.net/dl/hizindir/manifest.json", "summary": "Dosya ve videoları hızlı indir.",
+      "description": "Dosyaları parçalara bölüp hızlı indirir; YouTube ve 1000'den fazla siteden video ve fotoğraf indirir." },
+    { "id": "remotez", "name": "RemoteZ", "exe": "RemoteZ.exe", "app_id": "7C3E9A41-2B6D-4E58-9F1A-D5B0C8E47A12",
+      "feed": "https://updates.zeythan.net/dl/vdsbaglan/manifest.json", "summary": "Sunucularına tek yerden bağlan.",
+      "description": "Sunucu ve uzak bilgisayar bağlantılarını tek pencereden yönetir." }
+  ]
+}
